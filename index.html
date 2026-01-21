@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="CSS/style.css" />
+    <title>Data Diri - Tema Bunga Sky Blue</title>
+    <style></style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>🌸 Data Diri 🌸</h1>
+      <div class="data-item">
+        <label for="nama">Nama Lengkap:</label>
+        <input type="text" id="nama" placeholder="Masukkan nama lengkap Anda" />
+        <span class="flower-icon">🌺</span>
+        <div class="error-message" id="error-nama">
+          Nama lengkap wajib diisi.
+        </div>
+      </div>
+      <div class="data-item">
+        <label for="tanggal-lahir">Tanggal Lahir:</label>
+        <input type="date" id="tanggal-lahir" />
+        <span class="flower-icon">🌼</span>
+        <div class="error-message" id="error-tanggal-lahir">
+          Tanggal lahir wajib diisi.
+        </div>
+      </div>
+      <div class="data-item">
+        <label for="jurusan">Jurusan:</label>
+        <textarea id="jurusan" placeholder="Masukkan nama jurusan"></textarea>
+        <span class="flower-icon">🌻</span>
+        <div class="error-message" id="error-jurusan">Jurusan wajib diisi.</div>
+      </div>
+      <div class="data-item">
+        <label for="sekolah">Sekolah:</label>
+        <input type="text" id="sekolah" placeholder="Masukkan nama sekolah" />
+        <span class="flower-icon">🌷</span>
+        <div class="error-message" id="error-sekolah">Sekolah wajib diisi.</div>
+      </div>
+      <div class="data-item">
+        <label for="hobi">Hobi:</label>
+        <input type="text" id="hobi" placeholder="Masukkan hobi" />
+        <span class="flower-icon">🌹</span>
+        <div class="error-message" id="error-hobi">Hobi wajib diisi.</div>
+      </div>
+      <div class="data-item">
+        <label for="instagram">Instagram:</label>
+        <input
+          type="text"
+          id="instagram"
+          placeholder="Masukkan username Instagram Anda"
+        />
+        <span class="flower-icon">🌸</span>
+        <div class="error-message" id="error-instagram">
+          Instagram wajib diisi.
+        </div>
+      </div>
+      <div class="data-item">
+        <label for="foto">Foto Profil:</label>
+        <input type="file" id="foto" accept="image/*" />
+        <img id="photo-preview" alt="Preview Foto" draggable="true" />
+        <div class="drag-instruction">
+          Geser foto ke atas atau bawah untuk memindahkannya!
+        </div>
+      </div>
+      <button onclick="tampilkanData()">Tampilkan Data Diri</button>
+      <div id="output"></div>
+    </div>
+
+    <script>
+      feather.replace();
+    </script>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
